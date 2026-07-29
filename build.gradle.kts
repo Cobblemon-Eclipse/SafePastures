@@ -6,7 +6,7 @@ plugins {
 }
 
 group = "chadlymasterson.safepastures"
-version = "1.1.1+1.21.1"
+version = "1.1.1+1.21.1+eclipse.1"
 
 val minecraft_version: String by project
 val yarn_mappings: String by project
